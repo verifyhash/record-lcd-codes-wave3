@@ -1,0 +1,31 @@
+{
+  "title": "New Best-Known Binary (n = 44..50) and Ternary (n = 24) Euclidean LCD Codes (Wave 3)",
+  "upload_type": "software",
+  "description": "18 explicit full-support systematic Euclidean LCD codes (16 binary in 44 <= n <= 50 and 2 ternary at n = 24) strictly improving Wang, Liu, & Liu (2024, Table 6) and Li, Shi, & Liu (2024, Table 8), including three +2 distance improvements ([46,8,20]_2, [50,8,22]_2, [50,10,20]_2), three unconditional linear-UB optimality closures, and four Table-6 LCD upper-bound closures, with exhaustive Python 3 and Magma verification.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "LCD codes",
+    "linear complementary dual codes",
+    "binary codes",
+    "ternary codes",
+    "coding theory",
+    "EAQECC",
+    "side-channel masking",
+    "finite fields"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-lcd-codes-wave3/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
